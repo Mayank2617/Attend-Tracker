@@ -1,0 +1,23 @@
+# Dependencies (e.g., for Node.js projects)
+attendence-system-backend/node_modules/
+attendence-system-backend/.env
+attendence-system-frontend/node_modules/
+attendence-system-frontend/.env
+Ai Attendance System
+# Environment variables (sensitive data like API keys)
+.env
+
+# Build outputs (e.g., for Java or C++)
+dist/
+build/
+*.class
+
+# Python caches
+__pycache__/
+
+# System files (Mac)
+.DS_Store
+
+# IDE settings (optional)
+.vscode/
+.idea/
